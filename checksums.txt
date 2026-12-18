@@ -1,8 +1,8 @@
 9e126c423aca75b454ee768e5031b9457a490f6efc0e65177270b5be1d7f3ae1  claude-2.1.345-linux-x64-musl
 3040a189f7deb9aa8b3b7736479083e78614e676e8031d62d61c62fcf77948a8  claude-2.1.345-linux-arm64-musl
-493626d618ba486c9322d273f475d28ab55d45301c4827f148b702a39377a84d  codex-package-0.178.0-x86_64-unknown-linux-musl.tar.gz
-bff839b7a3e92e73b3258f3edf5c518ce2c14d25541430f1e74f8bbb2fcaeb5c  codex-package-0.178.0-aarch64-unknown-linux-musl.tar.gz
-f63eb18f629813fa5a79585c054964bbb85d28423a70ca2602d1949b43c16ed2  opencode-2.5.1-linux-x64-musl.tar.gz
-befa94dd732dbb13cfc10c01bb5c84cba25885ee82b4fa8edf656d6958ff96d7  opencode-2.5.1-linux-arm64-musl.tar.gz
+415bdd1152999b6d54c36986fb8f0b6fcf0ed6dfd1fdeab6f3137273cf1eb3cf  codex-package-0.179.0-x86_64-unknown-linux-musl.tar.gz
+2e03124a73bd05e332fca1d82beccdcdc05890ec3629fba919aa4044bec7d179  codex-package-0.179.0-aarch64-unknown-linux-musl.tar.gz
+eb871953468255dec1ea0af15ea03a1f99d23aa0692504a3b1a4d44de66663bb  opencode-2.6.3-linux-x64-musl.tar.gz
+9cf11e5264e9343f179873923b753f2e1683a57d56a876c3eca96143e597b6c6  opencode-2.6.3-linux-arm64-musl.tar.gz
 54268ab4643c00a290a29b0086066d64b3f56236dd805ec64629a86f9bd29fd0  ripgrep-16.0.0-x86_64-unknown-linux-musl.tar.gz
 374f1886be881e8e8683d7107278f7af1b6017fda75eb97de71f5783f42b0110  ripgrep-16.0.0-aarch64-unknown-linux-musl.tar.gz
